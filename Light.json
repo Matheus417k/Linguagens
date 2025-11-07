@@ -1,0 +1,15 @@
+{
+    "nome": "Maria",
+    "idade": 30,
+    "cidade": "São Paulo",
+    "isEstudante": false,
+    "cursos": [
+        "Engenharia",
+        "Ciência da Computação"
+    ],
+    "endereco": {
+        "rua": "Rua das Flores",
+        "numero": 123
+    },
+    "telefone": null
+}
